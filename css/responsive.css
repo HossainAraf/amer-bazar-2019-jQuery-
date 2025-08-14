@@ -1,0 +1,103 @@
+
+/*
+####
+M E D I A  Q U E R I E S
+####
+*/
+
+/*
+::::::::::::::::::::::::::
+Bootstrap 4 breakpoints
+*/
+
+/* 
+Extra small devices (portrait phones, less than 576px) 
+No media query since this is the default in Bootstrap because it is "mobile first"
+*/
+#carouselExampleIndicators{
+	display:block;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {  
+.brand{
+	padding: 1% 5%;
+	text-align:left;
+	margin-right:auto;
+}
+.contact{
+	color:#F3EDDF;
+	padding: 2% 5%;
+	text-align:right;
+	margin-left:auto;	
+}
+.overlay1 {
+    position: absolute;
+    top: -0.01%;
+}
+
+}
+
+/* Medium devices (tablets, 768px and up) The navbar toggle appears at this breakpoint */
+@media (min-width: 768px) {  
+.contact{
+	color:#F3EDDF;
+}
+.brand{
+	float:left;
+	margin-right:auto;
+	text-align:left;
+}
+#carouselExampleIndicators {
+    display: inherit;
+}
+
+.main_content_top .cat img {
+ 
+}
+.footer_top .footer_top_brand i, .footer_top .footer_top_brand span {
+    padding-top: 4%;
+}
+/*social  media*/
+.icon-button {
+    border-radius: 2.6rem;
+    font-size: 1.5rem;
+	width: 2.6rem;
+    height: 2.6rem;
+}
+.icon-button:hover span {
+	width: 2.7rem;
+	height: 2.7rem;
+	border-radius: 3.6rem;
+	left:0%;
+	top:0%;
+}
+.icon-button i {
+    left: 0.25rem;
+    top: 0.25rem;
+}
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+.contact{
+	color:#F3EDDF;
+}
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {  
+ .contact{
+	color:#F3EDDF;
+}  
+}
+
+
+
+/*
+::::::::::::::::::::::::::::::::::::::::::::::::::::
+Custom media queries
+*/
+
+/* Set width to make card deck cards 100% width */
+@media (max-width: 950px) { 
+
+}

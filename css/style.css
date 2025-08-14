@@ -1,0 +1,824 @@
+/*Auther:Md. Arafat Hossain*/
+/*Header*/
+#header{
+	width:100%;
+	height:auto;
+}
+.sticky {   position: fixed;   top: 0;   width: 100%; z-index:9999; }
+.brand{
+	margin:0;
+	padding:0;
+	text-align:center;
+	background:#0D9B61;
+}
+
+.brand .logo{
+	color:#F3EDDF;
+	
+}
+.brand .logo h4{
+font-family: 'Siyam Rupali';
+}
+.brand span{
+	color:#F3EDDF;
+}
+.contact{
+	background:#0D9B61;
+	color:#C0C0C0;
+	margin:0;
+	padding:0;
+	text-align:center;	
+}
+
+#header:hover .brand .logo, #header:hover .brand span {
+	color:#FFD700;
+}
+.contact:hover{
+	color:#004E7F;
+}
+/*Slider*/
+#carouselExampleIndicators{
+	/*! max-width:80%; */
+	margin: 0.5% auto;
+	border:1px solid #000;
+	padding:1%
+}
+/*  */
+section .main_content_top{
+	background:#90EE90;
+}
+.cat{
+	max-width:100%;
+	display:block;
+	margin:0 auto;
+	text-align:center;	
+	position: relative;
+}
+.main_content_top .cat img{
+	width:100%;
+	height:auto;
+	padding:0%;
+	overflow:hidden;
+	border:1px solid #90EE90;
+	border-radius:2%;
+	margin-top: 10%;
+	vertical-align: middle;
+}
+/*Image with Transparent Text*/
+.main_content_top .cat .content {
+  position: absolute;
+  bottom: 20%;
+  background: rgb(0, 0, 0); /* Fallback color */
+  background: rgba(0, 0, 0, 0.1); /* Black background with 0.5 opacity */
+  color: #f1f1f1;
+  width: 100%;
+  height: 10%;
+}
+.main_content_top .cat .content h5, .touch{
+	padding-bottom:15%;
+	font-family: 'Siyam Rupali';
+	font-size:90%;
+	
+}
+/*Image Overlay */
+.overlay1 {
+  position: absolute;
+  top: 0.25%;
+  /*! bottom: 0; */
+  left: 0%;
+  right: 0;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+.sample_1:hover .overlay1 {
+  opacity: 1;
+}
+.overlay2 {
+  position: absolute;
+  top: 0%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_2:hover .overlay2 {
+  opacity: 1;
+}
+.overlay3 {
+  position: absolute;
+  top: 0.25%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_3:hover .overlay3 {
+  opacity: 1;
+}
+.overlay4 {
+  position: absolute;
+  top: 0.15%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_4:hover .overlay4 {
+  opacity: 1;
+}
+.overlay5 {
+  position: absolute;
+  top:0%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /*! height: 100%; */
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_5:hover .overlay5 {
+  opacity: 1;
+}
+.overlay6 {
+  position: absolute;
+  top: 0%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /*! height: 100%; */
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_6:hover .overlay6 {
+  opacity: 1;
+}
+.overlay7 {
+  position: absolute;
+  top: 0%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /*! height: 100%; */
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_7:hover .overlay7 {
+  opacity: 1;
+}
+.overlay8 {
+  position: absolute;
+  top: 0%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /*! height: 100%; */
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_8:hover .overlay8 {
+  opacity: 1;
+}
+.overlay9 {
+  position: absolute;
+  top: 0%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /*! height: 100%; */
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_9:hover .overlay9 {
+  opacity: 1;
+}
+.overlay10 {
+  position: absolute;
+  top: 0.25%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /*! height: 100%; */
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+}
+
+.sample_10:hover .overlay10 {
+  opacity: 1;
+}
+/*princing hover */
+.button_bofore_after{
+	 	text-decoration:none;
+		display:block;
+		margin-bottom:10%;
+			
+}
+.content_bt_ba1{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba1:hover{
+	background:none;
+}
+.content_bt_ba1:before{
+	content:"গোপালভোগ";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba1:before{
+	left:0;
+
+}
+.content_bt_ba1:after{
+	content:"৳ ৫০-৭০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+
+}
+.button_bofore_after:hover .content_bt_ba1:after{
+	right:0;
+
+}
+.button_bofore_after:hover .touch{
+	position:relative;
+	left:-999px;
+}
+.content_bt_ba2{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba2:hover{
+	background:none;
+}
+.content_bt_ba2:before{
+	content:"হিমসাগর";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba2:before{
+	left:0;
+
+}
+.content_bt_ba2:after{
+	content:"৳ ৬০-৮০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba2:after{
+	right:0;
+
+}
+.content_bt_ba3{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba3:hover{
+	background:none;
+}
+.content_bt_ba3:before{
+	content:"ল্যাংড়া";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba3:before{
+	left:0;
+
+}
+.content_bt_ba3:after{
+	content:"৳ ৫০-৭০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba3:after{
+	right:0;
+
+}
+.content_bt_ba4{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba4:hover{
+	background:none;
+}
+.content_bt_ba4:before{
+	content:"আম্রপালি ";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba4:before{
+	left:0;
+
+}
+.content_bt_ba4:after{
+	content:"৳ ৮০-১০০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba4:after{
+	right:0;
+
+}
+.content_bt_ba5{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba5:hover{
+	background:none;
+}
+.content_bt_ba5:before{
+	content:"রানি পছন্দ";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba5:before{
+	left:0;
+
+}
+.content_bt_ba5:after{
+	content:"৳ ৪০-৫০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba5:after{
+	right:0;
+
+}
+.content_bt_ba6{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba6:hover{
+	background:none;
+}
+.content_bt_ba6:before{
+	content:"রাজভোগ";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba6:before{
+	left:0;
+
+}
+.content_bt_ba6:after{
+	content:"৳ ৭০-৮০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba6:after{
+	right:0;
+
+}
+.content_bt_ba7{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba7:hover{
+	background:none;
+}
+.content_bt_ba7:before{
+	content:"ফজলি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba7:before{
+	left:0;
+
+}
+.content_bt_ba7:after{
+	content:"৳ ৫০-৭০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba7:after{
+	right:0;
+}
+.content_bt_ba8{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba8:hover{
+	background:none;
+}
+.content_bt_ba8:before{
+	content:"সুরমা ফজলি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba8:before{
+	left:0;
+
+}
+.content_bt_ba8:after{
+	content:"৳ ৭০-৮০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba8:after{
+	right:0;
+}
+.content_bt_ba9{
+	background:#ddd;
+	text-decoration:none;
+	padding:0.3% 25%;
+	position:relative;
+	z-index:20;
+	overflow:hidden;
+	display:inline-block;
+}
+.content_bt_ba9:hover{
+	background:none;
+}
+.content_bt_ba9:before{
+	content:"আশ্বিনা";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0%;
+	left:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba9:before{
+	left:0;
+
+}
+.content_bt_ba9:after{
+	content:"৳ ৫০-৬০/কেজি";
+	text-align:center;
+	background:red;
+	position:absolute;
+	width:50%;
+	height:100%;
+	top:0;
+	right:-50%;
+	z-index:-5;
+	transition: .4s all ease;
+	color:#fff;
+	font-family: 'Siyam Rupali';
+	font-size:80%;
+	padding-top:1%;
+}
+.button_bofore_after:hover .content_bt_ba9:after{
+	right:0;
+}
+
+/*footer top section*/
+.footer_top .footer_top_brand i, .footer_top .footer_top_brand span {
+	padding-top:2%;
+	color:#fff;
+}
+
+/*Socail Media*/
+
+.sm{
+	height:1%;
+	padding: 2% 0%;
+}
+/* Wrapper */
+.icon-button {
+    background-color: white;
+    border-radius: 1.6rem;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 1.0rem;
+	width: 2rem;
+    height: 2rem;
+    line-height: 3.6rem;
+    margin: 0 2%;
+    position: relative;
+    text-align: center;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+   
+}
+
+/* Circle */
+.icon-button span {
+	border-radius: 0;
+	display: block;
+	height: 0;
+	margin: 0;
+	position: absolute;
+	-webkit-transition: all 0.3s;
+	   -moz-transition: all 0.3s;
+	     -o-transition: all 0.3s;
+	        transition: all 0.3s;
+	width: 0;
+}
+.icon-button:hover span {
+	width: 2rem;
+	height: 2rem;
+	border-radius: 3.6rem;
+	left:0%;
+	top:0%;
+}
+.envelope span {
+	background-color: #4099ff;
+}
+.facebook span {
+	background-color: #3B5998;
+}
+.google-plus span {
+	background-color: #db5a3c;
+}
+
+/* Icons */
+.icon-button i {
+    background: none;
+    color:#45619D;
+    height: 1rem;
+    left: 0;
+	width: 2rem;
+    line-height: 2rem;
+    position: absolute;
+    top: 0;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;   
+    z-index: 10;
+}
+.icon-button:hover i {
+	color:#fff;
+}
+.icon-button .fa-envelope {
+	color: #0f0;
+}
+.icon-button .fa-facebook {
+	color: #3B5998;
+}
+.icon-button:hover .fa-envelope,
+.icon-button:hover .fa-facebook
+ {
+	color: white;
+}
+/*Footer*/
+footer{
+	width:100%;
+	height:auto;
+}
+/*FAQ page*/
+.faq .btn{
+  font-family: "Siyam Rupali", 'sans-serif';
+}
+/*our garden*/
+.our_garden iframe{
+	width:58%;
+}
+.our_garden h5{
+	color:#fe3425;
+}
+.our_garden .garden img{
+	width: 60%;
+	height:auto;
+	margin: 1%;
+}
+
+.garden{
+	margin:0 auto;
+	
+}
